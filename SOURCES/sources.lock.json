@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "esbuild-0.27.2.tar.gz",
+      "gost12": "2126b0305813de19b218a1ebd94ebb6b552f209f2f1c387da7eb0a8b9466eb3b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "esbuild-0.27.2.tar.gz",
+      "remote_url": "https://github.com/evanw/esbuild/archive/refs/tags/v0.27.2.tar.gz#esbuild-0.27.2.tar.gz",
+      "sha256": "d16527a0b29c747d80afaa1cd362d7eee5814c0569af6cc2080e7343482b28d2",
+      "size": 1982660,
+      "token": "https://github.com/evanw/esbuild/archive/refs/tags/v0.27.2.tar.gz#esbuild-0.27.2.tar.gz",
+      "wanted": "esbuild-0.27.2.tar.gz"
+    },
+    {
+      "dst_name": "esbuild-0.27.2-vendor.tar.gz",
+      "gost12": "ca1bd719717afbb9269ace89318efea2e20b53e829ea60b7d38bdab555a0e0fe",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "esbuild-0.27.2-vendor.tar.gz",
+      "remote_url": null,
+      "sha256": "850fb841e36dc4e7877450aa5ae403432f5a3c83c6567ac0ca3358fe35f399f5",
+      "size": 876897,
+      "token": "esbuild-0.27.2-vendor.tar.gz",
+      "wanted": "esbuild-0.27.2-vendor.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "esbuild",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.27.2-1",
+    "name": "esbuild",
+    "release": "1",
+    "version": "0.27.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "esbuild.spec",
+    "gost12": "6fd5e19f4beecd80cdc98bd5b510d9945b92e2c4d432655ef71c31edc04c79f8",
+    "preprocessed_sha256": "87066d02df2b53a15ec3f83759428f2b5126a77dcac70e915188f6a02b5ceaf5",
+    "sha256": "41e88d84a922f04f19c428d283b5d5a7f6b159fde504674ac298e21418b9aa7e"
+  }
+}

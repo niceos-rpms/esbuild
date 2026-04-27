@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://esbuild.github.io"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "esbuild",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "esbuild"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.27.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "41e88d84a922f04f19c428d283b5d5a7f6b159fde504674ac298e21418b9aa7e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "805ae276e6653a1422ff0b575baa22f570d2c08a1cc33d8a5ec6b59a9824bf34"
+        }
+      ],
+      "purl": "pkg:rpm/esbuild@0.27.2-1",
+      "type": "library",
+      "version": "0.27.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d16527a0b29c747d80afaa1cd362d7eee5814c0569af6cc2080e7343482b28d2"
+        }
+      ],
+      "name": "esbuild-0.27.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/evanw/esbuild/archive/refs/tags/v0.27.2.tar.gz#esbuild-0.27.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "esbuild-0.27.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "850fb841e36dc4e7877450aa5ae403432f5a3c83c6567ac0ca3358fe35f399f5"
+        }
+      ],
+      "name": "esbuild-0.27.2-vendor.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "esbuild-0.27.2-vendor.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "esbuild-0.27.2-vendor.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://esbuild.github.io"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "esbuild",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "esbuild"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.27.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "41e88d84a922f04f19c428d283b5d5a7f6b159fde504674ac298e21418b9aa7e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "805ae276e6653a1422ff0b575baa22f570d2c08a1cc33d8a5ec6b59a9824bf34"
+        }
+      ],
+      "purl": "pkg:rpm/esbuild@0.27.2-1",
+      "type": "library",
+      "version": "0.27.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
